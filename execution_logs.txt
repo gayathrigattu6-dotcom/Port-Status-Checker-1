@@ -1,0 +1,10 @@
+PORT STATUS CHECKER - EXECUTION LOG
+
+Target: 127.0.0.1
+
+PORT        STATUS
+50505       Open
+50506       Closed
+50507       Closed
+
+Scan completed.
